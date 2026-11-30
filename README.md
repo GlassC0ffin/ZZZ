@@ -6,9 +6,21 @@ Distance Names uses ultrasonic distance to choose a group name, then responds wi
 
 ## Our Sensor
 
-![Our assembled sensor piece: Nano, two ultrasonic modules, OLED, and LEDs](bench/img/finished-piece.jpg)
+![Our assembled sensor piece: Nano, two ultrasonic modules, OLED, LEDs, and buzzers](bench/img/finished-build-nov30.jpg)
 
 The finished prototype has two ultrasonic modules, an Arduino Nano, an OLED, and LEDs. The current sketch reads the primary module on D9/D10; the second module is physically present but is not used by this version of the code. Each state already works from the first sensor alone.
+
+### Build and wiring photos
+
+![Earlier full build view showing the Nano, ultrasonic sensors, OLED, and LEDs](bench/img/finished-piece.jpg)
+
+![Close-up of the ultrasonic modules and piezo buzzers](bench/img/piezo-and-ultrasonic-closeup.jpg)
+
+![Close-up of the Nano and buzzer wiring](bench/img/nano-buzzer-wiring.jpg)
+
+![Nano pin header and connected jumper leads](bench/img/nano-pin-header.jpg)
+
+![OLED, LED indicators, and their breadboard wiring](bench/img/oled-and-led-wiring.jpg)
 
 ## State Table
 
