@@ -1,3 +1,4 @@
+
 // The Sensor Piece: Nano, HC-SR04 or US-025A, OLED, and three LEDs.
 #include <Wire.h>
 #include <Adafruit_GFX.h>
@@ -139,16 +140,26 @@ void setResponse(const String& name) {
   drawDisplay(name);
 }
 
+// Updated display: show Brennan instead of #BOI.
 void drawDisplay(const String& name) {
   display.clearDisplay();
   display.setTextColor(SSD1306_WHITE);
-  display.setTextSize(name == "nobody" ? 2 : 3);
+
+  String displayName = name;
+
+  if (name == "#BOI") {
+    displayName = "BRENNAN";
+  }
+
+  display.setTextSize(2);
   display.setCursor(0, 0);
-  display.print(name == "nobody" ? "NOBODY" : name);
+  display.print(name == "nobody" ? "NOBODY" : displayName);
+
   display.setTextSize(2);
   display.setCursor(0, 38);
   display.print("cm ");
   display.print(shownCm, 1);
+
   display.display();
 }
 
